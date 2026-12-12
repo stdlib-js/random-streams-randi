@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-18)
+## Unreleased (2026-12-12)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`05de953`](https://github.com/stdlib-js/stdlib/commit/05de95303a8e12e7cc5c1c0d07905284e261d51f) - widen `seed`/`state` types in `random/streams/randi` [(#17417)](https://github.com/stdlib-js/stdlib/pull/17417)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`05de953`](https://github.com/stdlib-js/stdlib/commit/05de95303a8e12e7cc5c1c0d07905284e261d51f) - **fix:** widen `seed`/`state` types in `random/streams/randi` [(#17417)](https://github.com/stdlib-js/stdlib/pull/17417) _(by Philipp Burckhardt)_
 -   [`75a9f4d`](https://github.com/stdlib-js/stdlib/commit/75a9f4dfad0a296d9d57a475e683cf023d977151) - **bench:** refactor to use string interpolation in `@stdlib/random-streams` [(#11422)](https://github.com/stdlib-js/stdlib/pull/11422) _(by Karan Anand)_
 
 </details>
@@ -24,9 +35,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Philipp Burckhardt
 
 </section>
 
